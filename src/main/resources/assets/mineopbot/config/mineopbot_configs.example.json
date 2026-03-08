@@ -1,0 +1,10 @@
+{
+  "configs": [
+    {
+      "name": "default",
+      "apiKey": "your-api-key-here",
+      "baseUrl": "https://api.openai.com/v1",
+      "modelName": "gpt-4o"
+    }
+  ]
+}
